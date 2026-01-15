@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "AD295FD4081C938876952BC30851C1C4",
+      "domain": "o2.openmrs.org",
+      "path": "/openmrs",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "referenceapplication.lastSessionLocation",
+      "value": "4",
+      "domain": "o2.openmrs.org",
+      "path": "/openmrs",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_REFERENCE_APPLICATION_LAST_USER_",
+      "value": "92668751",
+      "domain": "o2.openmrs.org",
+      "path": "/openmrs",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
